@@ -1,0 +1,371 @@
+@media screen and (max-width: 768px) {
+    .nav {
+        left: 71px;
+    }
+
+    .logo a img {
+        width: 50%;
+
+    }
+
+    .logo a {
+        text-align: center;
+    }
+
+    .nav ul li {
+        font-size: 2.1rem;
+    }
+
+    .logo h2 {
+        font-size: 2.6rem;
+    }
+
+    .sec1 {
+        padding: 42px 0px 42px;
+    }
+
+    .sec2-col1 {
+        justify-content: space-evenly;
+    }
+
+    .sec2-col3 {
+        justify-content: space-around;
+    }
+
+    .sec1 h2 {
+        font-size: 3.1rem;
+    }
+
+    .box {
+        margin-top: 15px;
+    }
+
+    .sec2-col4,
+    .sec2-col4-1 {
+        justify-content: center;
+        gap: 5%;
+        margin-top: 15px;
+    }
+
+    .cards {
+        padding-bottom: 15px;
+    }
+
+    .msg1 {
+        margin-bottom: 15px;
+    }
+
+    .text {
+        padding-left: 0px;
+        margin-left: 7%;
+    }
+
+    .text input {
+        width: 85%;
+    }
+
+    .input {
+        margin-left: 7%;
+        margin-top: 1%;
+        width: 121px;
+    }
+
+    .content {
+        align-items: center;
+    }
+
+    .cont h2 {
+        font-size: 2.25rem;
+    }
+
+    .cont p {
+        font-size: 0.75rem;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .nav {
+        left: 71px;
+    }
+
+    .logo a img {
+        width: 50%;
+
+    }
+
+    .logo a {
+        text-align: center;
+    }
+
+    .nav ul li {
+        font-size: 2.1rem;
+    }
+
+    .logo h2 {
+        font-size: 2.0rem;
+    }
+
+    .sec1 {
+        padding: 42px 0px 42px;
+    }
+
+    .sec2-col1 {
+        gap: 5px;
+        width: 99%;
+    }
+
+    .sec2-col2 p {
+        text-align: center;
+    }
+
+    .sec2-col3 {
+        justify-content: space-around;
+    }
+
+    .sec1 h2 {
+        font-size: 2.5rem;
+    }
+
+    .box {
+        margin-top: 15px;
+    }
+
+    .sec2-col4,
+    .sec2-col4-1 {
+        justify-content: center;
+        gap: 5%;
+        margin-top: 0px;
+    }
+
+    .cards {
+        padding-bottom: 15px;
+    }
+
+    .msg1 {
+        margin-bottom: 15px;
+    }
+
+    .text {
+        padding-top: 20px;
+    }
+
+    .text input {
+        width: 85%;
+    }
+
+    .input {
+        margin-left: 7%;
+        margin-top: 1%;
+        width: 121px;
+    }
+
+    .content {
+        align-items: center;
+    }
+
+    .cont h2 {
+        font-size: 2.25rem;
+    }
+
+    .cont p {
+        font-size: 0.75rem;
+    }
+
+    .sec1 p {
+        font-size: 1.0rem;
+    }
+
+    .sec {
+        height: 1130px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .nav {
+        top: 163px;
+        left: 50px;
+    }
+
+    .nav ul li {
+        color: #C2C5C1;
+        font-size: 1.1rem;
+    }
+
+    .nav ul li a {
+        color: #C2C5C1;
+        font-size: 1rem;
+    }
+
+    .header {
+        height: 690px;
+    }
+
+    .logo {
+        height: 655px;
+    }
+
+    .logo h2 {
+        font-size: 1.5rem;
+    }
+
+    .text {
+        width: 105%;
+        margin-left: 4%;
+    }
+
+    .input {
+        margin-left: 4%;
+        margin-top: 3%;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .sec2-col2 h2 {
+        font-size: 2rem;
+    }
+
+    .sec2-col2 p {
+        font-size: 1rem;
+    }
+
+    .sec1 h2 {
+        font-size: 1.5rem;
+    }
+
+    .box {
+        width: 299px;
+        height: 207px;
+    }
+
+    .box h2 {
+        font-size: 1.6rem;
+    }
+
+    .box p {
+        font-size: 0.6rem;
+    }
+
+    .cont h2 {
+        font-size: 1.25rem;
+    }
+
+    cont p {
+        font-size: 0.6rem;
+    }
+
+    .msg label,
+    .text label {
+        font-size: 1.3rem;
+    }
+
+    .msg input {
+        font-size: 0.6rem;
+        width: 323px;
+        height: 42px;
+    }
+
+    .text input {
+        width: 85%;
+        font-size: 0.6rem;
+        height: 106px;
+    }
+
+    .text {
+        margin-left: 3%;
+    }
+
+    .input {
+        margin-left: 3%;
+        width: 85px;
+        height: 39px;
+        font-size: 1.3rem;
+    }
+
+    .footer p {
+        font-size: 0.9rem;
+    }
+
+}
+
+@media screen and (max-width: 320px) {
+
+    .nav {
+        left: 25px;
+    }
+
+    .nav ul li:hover a {
+        margin-left: -3px;
+    }
+
+    .logo h2 {
+        font-size: 1.2rem;
+    }
+
+    .icon img {
+        width: 40px;
+        height: 32px;
+    }
+
+    .column h2{
+        font-size: 1.6rem;
+    }
+
+    .column p{
+        font-size: 0.7rem;
+    }
+
+    .col-1{
+        padding-top: 32px;
+        height: 375px;
+    }
+
+    sec2-col2 h2 {
+    font-size: 1.5rem;
+  }
+
+  .sec2-col2 p {
+    font-size: 0.7rem;
+  }
+
+  .img1 img {
+  width: 236px;
+  height: 244px;
+}
+
+  .img1{
+    padding: 25px 0px;
+  }
+
+  .img1 h2{
+    font-size: 2rem;
+  }
+
+  .img1 p{
+    font-size: 1rem;
+  }
+
+   .box h2 {
+    font-size: 1.4rem;
+  }
+
+   .box {
+    width: 296px;
+    height: 192px;
+  }
+
+   .sec1 p {
+    font-size: 0.6rem;
+  }
+
+   .cont p {
+    font-size: 0.6rem;
+  }
+
+   .msg input {
+    width: 286px;
+   }
+
+    .footer p {
+    font-size: 0.8rem;
+  }
+}
